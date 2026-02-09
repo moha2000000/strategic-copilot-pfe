@@ -1,0 +1,18 @@
+{
+  "name": "workflow-n8n",
+  "version": "1.0.0",
+  "description": "PFE Agentic AI - appels n8n (webhooks)",
+  "type": "module",
+  "scripts": {
+    "pfe:test": "node pfe-test-workflows.js",
+    "pfe:test:all": "node pfe-test-workflows.js all",
+    "pfe:test:viability": "node pfe-test-workflows.js viability",
+    "pfe:test:details": "node pfe-test-workflows.js details",
+    "pfe:test:talents": "node pfe-test-workflows.js talents",
+    "pfe:test:risks": "node pfe-test-workflows.js risks",
+    "pfe:test:what-if": "node pfe-test-workflows.js what-if"
+  },
+  "optionalDependencies": {
+    "dotenv": "^16.6.1"
+  }
+}
